@@ -1,3 +1,0 @@
-Battleship is a strategy guessing game played by two players. Each player has a certain amount of battleships that they place on a grid at the start of the game. The players then take turns calling out grid references trying to guess the location of the other player's battleships. The winner is the person that correctly guesses all the battleship positions of the other player. 
-
-The game is built for PC. 
