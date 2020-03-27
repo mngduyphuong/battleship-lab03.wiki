@@ -1,5 +1,6 @@
+### Title Screen
 The game will start with title screen<br>
-
+### Main menu
 The next interface is Menu. There are 4 elements in this menu:
 * New game: playing your game with AI.
 * Multiplayer: playing with your friends on the same device or with the internet connection.
