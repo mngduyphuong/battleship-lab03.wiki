@@ -1,2 +1,2 @@
 # Group3's battleship wiki
-Tutorial time: Friday 12:30 - 14:30
+![source: https://wallpaperaccess.com/full/1486722.jpg](https://wallpaperaccess.com/full/1486722.jpg)
