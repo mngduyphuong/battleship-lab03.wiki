@@ -6,7 +6,10 @@ Title screen
 ![](https://cdn.discordapp.com/attachments/692913680479944747/692933733271208006/unknown.png)
 
 Main Menu
-![](https://cdn.discordapp.com/attachments/692913680479944747/692933681115037736/unknown.png)
+![](https://cdn.discordapp.com/attachments/692913680479944747/692936707326214174/unknown.png)
+
+Settings
+![](https://cdn.discordapp.com/attachments/692913680479944747/692936752171843664/unknown.png)
 
 Ship setup menu
 ![](https://cdn.discordapp.com/attachments/692913680479944747/692932343094312960/setup.jpg)
