@@ -18,3 +18,5 @@ There are 5 ships in total with different length:
 You can press spacebar to rotate the ship.
 ### In-game interface
 You click on the square to shoot the enemy ships. If you hit, the red mark will pop-up on the screen. Destroy all the enemy ship to win.
+### Post-game interface
+User can review the game to get the scores and results. Press the Menu button to get back to the main menu.
