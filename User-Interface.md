@@ -8,9 +8,13 @@ The next interface is Menu. There are 4 elements in this menu:
 * Settings: change your game's settings, such as game music, volume, resolutions, e.t.c
 * Quit: Exit the game.
 ### Setting
-You can change your volume or resolution
-###Ship setup menu
-There are 5 ships in total with different length: 2 squares, 3 squares, 4 squares and 5 squares.<br>
+You can change your volume or resolution. <br>
+### Ship setup menu
+There are 5 ships in total with different length: 
+*one ship with 2 squares.
+* two ships with 3 squares.
+* one ship with 4 squares.
+* one ship with 5 squares
 You can press spacebar to rotate the ship.
-###In-game interface
-You click on the square to shoot the enemy ships. If you hit, the red mark will pop-up on the screen. Destroy all the enermy ship to win
+### In-game interface
+You click on the square to shoot the enemy ships. If you hit, the red mark will pop-up on the screen. Destroy all the enemy ship to win.
