@@ -6,4 +6,11 @@ The next interface is Menu. There are 4 elements in this menu:
 * Play: playing your game with AI.
 * Multiplayer: playing with your friends on the same device or with the internet connection.
 * Settings: change your game's settings, such as game music, volume, resolutions, e.t.c
-* Quit: Exit the game
+* Quit: Exit the game.
+### Setting
+You can change your volume or resolution
+###Ship setup menu
+There are 5 ships in total with different length: 2 squares, 3 squares, 4 squares and 5 squares.<br>
+You can press spacebar to rotate the ship.
+###In-game interface
+You click on the square to shoot the enemy ships. If you hit, the red mark will pop-up on the screen. Destroy all the enermy ship to win
