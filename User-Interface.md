@@ -14,7 +14,7 @@ There are 5 ships in total with different length:
 *one ship with 2 squares.
 * two ships with 3 squares.
 * one ship with 4 squares.
-* one ship with 5 squares
+* one ship with 5 squares. <br>
 You can press spacebar to rotate the ship.
 ### In-game interface
 You click on the square to shoot the enemy ships. If you hit, the red mark will pop-up on the screen. Destroy all the enemy ship to win.
